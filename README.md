@@ -1,3 +1,5 @@
+<img width="1280" height="833" alt="image" src="https://github.com/user-attachments/assets/149e0018-71d8-439a-9bfd-26af7b048445" />
+
 # FPGA LED Pattern Generator
 
 This repository contains an FPGA project that implements an LED pattern generator for the Nexys A7 100T development board. The design features a clock divider and uses switch inputs to control both the speed and the pattern displayed on the 16 onboard LEDs.
